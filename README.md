@@ -35,3 +35,4 @@ neglected.
 
 # RESULT:
 Thus short circuit analysis by line to line fault is performed in etap software and the output is verified.
+ 
